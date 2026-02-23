@@ -1,0 +1,17 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Sensitive files
+.env
+.env.*
+.local
+.replit
+attached_assets
+
+# Build folders
+.next
+build
